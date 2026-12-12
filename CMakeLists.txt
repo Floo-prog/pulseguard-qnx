@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.16)
+project(pulseguard C)
+set(CMAKE_C_STANDARD 11)
+add_compile_options(-Wall -Wextra)
+include_directories(include)
+add_library(pulseguard_core src/pulseguard.c)
+add_executable(pulseguard src/main.c)
+target_link_libraries(pulseguard pulseguard_core)
+# QNX-native binaries: only meaningful with the SDP 8.0 qcc toolchain
+# (cmake/qnx-aarch64.cmake); on Linux they build as explanatory stubs.
+add_executable(pulseguard-server src/qnx_server.c)
+target_link_libraries(pulseguard-server pulseguard_core)
+add_executable(pulseguard-client src/qnx_client.c)
+target_link_libraries(pulseguard-client pulseguard_core)
+enable_testing()
+add_executable(test_pulseguard tests/test_pulseguard.c)
+target_link_libraries(test_pulseguard pulseguard_core)
+add_test(NAME pulseguard_unit COMMAND test_pulseguard)

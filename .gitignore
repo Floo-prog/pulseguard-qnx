@@ -1,0 +1,5 @@
+build/
+build-qnx/
+build-qnx-cmake/
+__pycache__/
+*.o

@@ -1,0 +1,8 @@
+{
+  "tool":"pulseguard","version":1,"scenario":"mixed",
+  "system_state":"OK","channels":[
+    {"name":"motor-encoder","period_us":1000,"deadline_us":200,"state":"OK","beats":112,"on_time":111,"late":1,"missed":8,"jitter_mean_us":71.9,"jitter_max_us":7993,"jitter_p95_us":16,"transitions":6},
+    {"name":"imu","period_us":5000,"deadline_us":1000,"state":"OK","beats":120,"on_time":83,"late":37,"missed":37,"jitter_mean_us":-49.5,"jitter_max_us":2457,"jitter_p95_us":4096,"transitions":22},
+    {"name":"vitals-monitor","period_us":10000,"deadline_us":2000,"state":"OK","beats":120,"on_time":120,"late":0,"missed":0,"jitter_mean_us":2.5,"jitter_max_us":100,"jitter_p95_us":128,"transitions":0}
+  ]
+}

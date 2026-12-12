@@ -1,0 +1,25 @@
+[t= 41.040 ms] system WARN       encoder=WARN imu=OK vitals=OK
+[t= 43.040 ms] system CRITICAL   encoder=CRITICAL imu=OK vitals=OK
+[t= 46.040 ms] system SAFE_STOP  encoder=SAFE_STOP imu=OK vitals=OK
+[t= 59.995 ms] system CRITICAL   encoder=CRITICAL imu=OK vitals=OK
+[t= 62.991 ms] system WARN       encoder=WARN imu=OK vitals=OK
+[t= 65.993 ms] system OK         encoder=OK imu=OK vitals=OK
+[t=204.848 ms] system WARN       encoder=OK imu=WARN vitals=OK
+[t=209.848 ms] system CRITICAL   encoder=OK imu=CRITICAL vitals=OK
+[t=224.848 ms] system SAFE_STOP  encoder=OK imu=SAFE_STOP vitals=OK
+[t=299.804 ms] system CRITICAL   encoder=OK imu=CRITICAL vitals=OK
+[t=314.851 ms] system WARN       encoder=OK imu=WARN vitals=OK
+[t=329.847 ms] system OK         encoder=OK imu=OK vitals=OK
+[t=404.780 ms] system WARN       encoder=OK imu=OK vitals=WARN
+[t=424.752 ms] system CRITICAL   encoder=OK imu=OK vitals=CRITICAL
+[t=454.725 ms] system SAFE_STOP  encoder=OK imu=OK vitals=SAFE_STOP
+[t=600.422 ms] system CRITICAL   encoder=OK imu=OK vitals=CRITICAL
+[t=630.366 ms] system WARN       encoder=OK imu=OK vitals=WARN
+[t=660.332 ms] system OK         encoder=OK imu=OK vitals=OK
+
+PulseGuard scenario=dropout beats/channel=120 virtual_time=1190.3 ms wall_start=1151732379 us
+channel            period  deadline state       beats    late  missed jitter_max jitter_p95
+motor-encoder      1000us     200us OK            112       1       8     7993us       16us
+imu                5000us    1000us OK            112       1       9    40020us       64us
+vitals-monitor    10000us    2000us OK            112       1       8    79921us      128us
+SYSTEM STATE: OK

@@ -1,0 +1,4 @@
+channel,period_us,deadline_us,state,beats,on_time,late,missed,jitter_mean_us,jitter_max_us,jitter_p95_us,transitions
+motor-encoder,1000,200,OK,112,111,1,8,71.9,7993,16,6
+imu,5000,1000,OK,120,83,37,37,-49.5,2457,4096,22
+vitals-monitor,10000,2000,OK,120,120,0,0,2.5,100,128,0
